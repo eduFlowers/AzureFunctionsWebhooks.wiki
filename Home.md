@@ -1,3 +1,3 @@
 Welcome to the AzureFunctionsWebhooks wiki!
 Edit for azure function.
-Added secret 1
+Added secret 2
